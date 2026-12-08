@@ -3,7 +3,7 @@
 Global rules: `../CLAUDE.md`. This file adds project rules.
 
 ## Goal
-- (One or two lines: what this project does and for whom.)
+- Test project. Proves the template, the agent loop and the secrets block work.
 
 ## Commands
 - Install / sync: `uv sync`
@@ -23,4 +23,4 @@ Global rules: `../CLAUDE.md`. This file adds project rules.
 - New dependency: `uv add <pkg>`, never `pip install`.
 
 ## Lessons learned
-- (One line each, with the date.)
+- 2026-12-08: .venv was first built with pip (no uv yet). After uv is installed: `rm -rf .venv && uv sync`.
